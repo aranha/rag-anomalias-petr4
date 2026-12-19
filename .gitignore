@@ -1,0 +1,19 @@
+# Credenciais: nunca versionar
+.env
+.env.*
+*.env
+secrets.*
+
+# Rastreamento e ambientes locais
+wandb/
+mlruns/
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Modelos serializados (ficam no W&B)
+*.joblib
+
+# Sistema
+.DS_Store

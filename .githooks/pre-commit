@@ -1,0 +1,3 @@
+#!/bin/sh
+# Bloqueia commits com chave, token, senha, matrícula, e-mail de login ou emoji.
+exec python3 "$(git rev-parse --show-toplevel)/tools/check_notebooks.py" --staged

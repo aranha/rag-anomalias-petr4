@@ -1,0 +1,13 @@
+Trabalho em grupo - Arquitetura e Governança de Soluções de IA
+
+Integrantes:
+- Paulo (completar com o nome completo)
+- Marcus (completar com o nome completo)
+- Rafael (completar com o nome completo)
+- Vinicius (completar com o nome completo)
+
+Tema: Explicador de dias anômalos da PETR4 (ML com validação walk-forward e RAG sobre documentos da Petrobras)
+
+Repositório público: https://github.com/aranha/rag-anomalias-petr4
+Notebook principal: rag_anomalias_petr4.ipynb
+Abrir no Colab: https://colab.research.google.com/github/aranha/rag-anomalias-petr4/blob/main/rag_anomalias_petr4.ipynb
