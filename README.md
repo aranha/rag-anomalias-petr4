@@ -40,9 +40,11 @@ O registro da matrícula no `pgl_auth` é feito uma única vez por aluno, fora d
 | `data/corpus_chunks_<configuração>.jsonl` | Marcus | Rafael, Vinicius | uma linha por trecho, com `page_content` e `metadata` (`fonte`, `data`, `trecho_id`) |
 | `retrieve(query, k) -> list[Document]` | Rafael | Vinicius | uma função por arquitetura, mesma assinatura |
 
-Arquivos gerados no Colab não voltam sozinhos para o repositório: baixe pelo painel de arquivos e faça o commit.
+Arquivos gerados no Colab não voltam sozinhos para o repositório: baixe pelo painel de arquivos e envie por branch e pull request. Os CSVs de preços da seção 3 não são versionados (ver `data/README.md`).
 
 ## Fluxo de trabalho
+
+A `main` é protegida: ninguém envia commit direto. Toda mudança entra por um branch e um pull request, mesmo as do dono do repositório.
 
 ```bash
 git clone https://github.com/aranha/rag-anomalias-petr4.git
@@ -50,13 +52,19 @@ cd rag-anomalias-petr4
 git config core.hooksPath .githooks
 ```
 
-O último comando liga o hook que bloqueia commits com chave, token, senha, matrícula, e-mail de login ou emoji. Cada pessoa edita só o próprio notebook em `secoes/`. Antes de enviar:
+O último comando liga o hook que bloqueia commits com chave, token, senha, matrícula, e-mail de login ou emoji. Cada pessoa edita só o próprio notebook em `secoes/`. Para cada mudança:
 
 ```bash
-git pull --rebase
+git switch main && git pull --ff-only
+git switch -c seunome/assunto
+# edite o seu notebook ou arquivo
 python3 tools/check_notebooks.py
-git push
+git add caminho/do/arquivo
+git commit -m "Descrição curta do que mudou"
+git push -u origin seunome/assunto
 ```
+
+Depois do push, abra o pull request para a `main` pelo link que o `git push` imprime ou com `gh pr create`. O pull request não exige aprovação, mas avise o grupo antes de integrar. Depois de integrado, volte para a `main` e rode `git pull --ff-only`.
 
 Para a entrega, `python3 tools/check_notebooks.py --final` também exige que não sobre nenhuma marca `A PREENCHER` nem célula de código sem texto antes.
 
