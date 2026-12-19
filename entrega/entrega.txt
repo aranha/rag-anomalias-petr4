@@ -1,10 +1,10 @@
 Trabalho em grupo - Arquitetura e Governança de Soluções de IA
 
 Integrantes:
-- Paulo (completar com o nome completo)
-- Marcus (completar com o nome completo)
-- Rafael (completar com o nome completo)
-- Vinicius (completar com o nome completo)
+- Paulo Euclydes Aranha Junior
+- Marcus Vinicius da Cruz Santos
+- Rafael Oliveira de Lima
+- Vinícius Eduardo Silva Oliveira
 
 Tema: Explicador de dias anômalos da PETR4 (ML com validação walk-forward e RAG sobre documentos da Petrobras)
 
