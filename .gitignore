@@ -17,3 +17,8 @@ __pycache__/
 
 # Sistema
 .DS_Store
+
+# Preços do Yahoo Finance: termos de uso restringem a redistribuição
+data/prices_petr4.csv
+data/benchmark_bvsp.csv
+data/earnings_dates_petr4.csv
