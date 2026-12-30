@@ -1,0 +1,4 @@
+﻿arquitetura,total_avaliacoes,respostas_corretas,taxa_acerto,taxa_recuperacao,total_chamadas_llm,media_chamadas_llm,tempo_medio_segundos,taxa_sucesso_operacional
+Basic RAG,12,9,75.0,100.0,10.0,0.8333333333333334,1.7083333333333333,100.0
+Multi-Query,12,9,75.0,100.0,22.0,1.8333333333333333,4.965,100.0
+RAG Agêntico,12,10,83.33333333333334,90.0,27.0,2.25,6.02,100.0
