@@ -22,3 +22,4 @@ __pycache__/
 data/prices_petr4.csv
 data/benchmark_bvsp.csv
 data/earnings_dates_petr4.csv
+data/prices_petr4_unadjusted.csv
