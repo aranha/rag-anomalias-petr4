@@ -1,0 +1,362 @@
+{
+  "avaliacao_v2:Basic RAG:01": {
+    "id": 1,
+    "arquitetura": "Basic RAG",
+    "pergunta": "Qual comunicado sobre o desempenho financeiro da Petrobras foi divulgado em 02/03/2023?",
+    "resposta_esperada": "Comunicado ao Mercado sobre o desempenho financeiro da Petrobras no 4T22.",
+    "resposta": "Explicação possível: Foi divulgado o desempenho financeiro da Petrobras referente ao 4T22 em 2023-03-02. O trecho não afirma que esse fato moveu o preço da ação.",
+    "hash_resposta": "700cfb1fba5b269ec4c140bf1898a47818d7d7055c3a01882924afcc1b17c5b0",
+    "acerto": 1,
+    "observacoes": "Resposta compatível com a resposta esperada."
+  },
+  "avaliacao_v2:Multi-Query:01": {
+    "id": 1,
+    "arquitetura": "Multi-Query",
+    "pergunta": "Qual comunicado sobre o desempenho financeiro da Petrobras foi divulgado em 02/03/2023?",
+    "resposta_esperada": "Comunicado ao Mercado sobre o desempenho financeiro da Petrobras no 4T22.",
+    "resposta": "Explicação possível: Foi divulgado um comunicado sobre o desempenho financeiro da Petrobras referente ao 4T22 em 2023-03-02. O trecho não afirma que esse fato moveu o preço da ação.",
+    "hash_resposta": "8015121393c50d41412d595753442e054a6b277e95a1e8007f5654d04540bf5a",
+    "acerto": 1,
+    "observacoes": "Resposta compatível com a resposta esperada."
+  },
+  "avaliacao_v2:RAG Agêntico:01": {
+    "id": 1,
+    "arquitetura": "RAG Agêntico",
+    "pergunta": "Qual comunicado sobre o desempenho financeiro da Petrobras foi divulgado em 02/03/2023?",
+    "resposta_esperada": "Comunicado ao Mercado sobre o desempenho financeiro da Petrobras no 4T22.",
+    "resposta": "No dia 02 de março de 2023, a Petrobras divulgou um comunicado ao mercado referente ao desempenho financeiro da empresa no quarto trimestre de 2022 (4T22). Este comunicado é classificado como uma apresentação a analistas e agentes do mercado.\n\nVocê pode acessar o documento oficial através do seguinte link: [Comunicado ao Mercado - Desempenho Financeiro 4T22](https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1067587&numSequencia=592317&numVersao=1).\n\n**Fonte:** CVM IPE - Comunicado ao Mercado  \n**Data:** 2023-03-02  \n**Identificador do Trecho:** 500_100_00000",
+    "hash_resposta": "570c84f36282eea8bd4affea7f3c4b9b8306198173c68b21da7bb31f74e64850",
+    "acerto": 1,
+    "observacoes": "Resposta compatível com a resposta esperada."
+  },
+  "avaliacao_v2:Basic RAG:02": {
+    "id": 2,
+    "arquitetura": "Basic RAG",
+    "pergunta": "Qual programa relacionado às ações da Petrobras foi divulgado em fato relevante de 04/08/2023?",
+    "resposta_esperada": "Programa de recompra de ações.",
+    "resposta": "Explicação possível: Foi divulgado em 2023-08-04 um fato relevante sobre o programa de recompra de ações da Petrobras. O trecho não afirma que esse fato moveu o preço da ação.",
+    "hash_resposta": "e0ff8740d62515aaef1201c18030812053403f816e407700b6c95374477d2e07",
+    "acerto": 1,
+    "observacoes": "Resposta compatível com a resposta esperada."
+  },
+  "avaliacao_v2:Multi-Query:02": {
+    "id": 2,
+    "arquitetura": "Multi-Query",
+    "pergunta": "Qual programa relacionado às ações da Petrobras foi divulgado em fato relevante de 04/08/2023?",
+    "resposta_esperada": "Programa de recompra de ações.",
+    "resposta": "Explicação possível: Foi divulgado em 2023-08-04 um fato relevante sobre o programa de recompra de ações da Petrobras. O trecho não afirma que esse fato moveu o preço da ação.",
+    "hash_resposta": "e0ff8740d62515aaef1201c18030812053403f816e407700b6c95374477d2e07",
+    "acerto": 1,
+    "observacoes": "Resposta compatível com a resposta esperada."
+  },
+  "avaliacao_v2:RAG Agêntico:02": {
+    "id": 2,
+    "arquitetura": "RAG Agêntico",
+    "pergunta": "Qual programa relacionado às ações da Petrobras foi divulgado em fato relevante de 04/08/2023?",
+    "resposta_esperada": "Programa de recompra de ações.",
+    "resposta": "Não consegui encontrar informações específicas sobre um fato relevante divulgado pela Petrobras em 04/08/2023. Os documentos disponíveis não incluem essa data ou informações relacionadas a um programa específico.\n\nSe precisar de mais informações ou de outro tipo de consulta, estou à disposição para ajudar!",
+    "hash_resposta": "063e9e720ecca7cb33679d712126c3769c560e5d1108a6fd39ab5e6e94034726",
+    "acerto": 0,
+    "observacoes": "Recuperação de 8 trecho(s) fora da janela temporal. Trecho esperado não recuperado. Não identificou o programa de recompra de ações."
+  },
+  "avaliacao_v2:Basic RAG:03": {
+    "id": 3,
+    "arquitetura": "Basic RAG",
+    "pergunta": "Qual comunicado relacionado à eleição da nova presidente da Petrobras foi divulgado em 15/05/2024?",
+    "resposta_esperada": "Comunicado sobre os próximos passos para a eleição da nova presidente da Petrobras.",
+    "resposta": "Explicação possível: Foi divulgado em 2024-05-15 um comunicado sobre os próximos passos para a eleição de sua nova Presidente. O trecho não afirma que esse fato moveu o preço da ação.",
+    "hash_resposta": "e6e394507b5c6fe18a0fb39583a7021b9c5c467994e5964d6fc8ec161bfb8601",
+    "acerto": 1,
+    "observacoes": "Resposta compatível com a resposta esperada."
+  },
+  "avaliacao_v2:Multi-Query:03": {
+    "id": 3,
+    "arquitetura": "Multi-Query",
+    "pergunta": "Qual comunicado relacionado à eleição da nova presidente da Petrobras foi divulgado em 15/05/2024?",
+    "resposta_esperada": "Comunicado sobre os próximos passos para a eleição da nova presidente da Petrobras.",
+    "resposta": "Explicação possível: Foi divulgado em 2024-05-15 um comunicado sobre os próximos passos para a eleição de sua nova Presidente. O trecho não afirma que esse fato moveu o preço da ação.",
+    "hash_resposta": "e6e394507b5c6fe18a0fb39583a7021b9c5c467994e5964d6fc8ec161bfb8601",
+    "acerto": 1,
+    "observacoes": "Resposta compatível com a resposta esperada."
+  },
+  "avaliacao_v2:RAG Agêntico:03": {
+    "id": 3,
+    "arquitetura": "RAG Agêntico",
+    "pergunta": "Qual comunicado relacionado à eleição da nova presidente da Petrobras foi divulgado em 15/05/2024?",
+    "resposta_esperada": "Comunicado sobre os próximos passos para a eleição da nova presidente da Petrobras.",
+    "resposta": "No dia 15 de maio de 2024, a Petrobras divulgou um comunicado ao mercado e um fato relevante relacionados à eleição de sua nova presidente. \n\n1. **Comunicado ao Mercado**:\n   - **Data**: 15/05/2024\n   - **Assunto**: Próximos passos para a eleição da nova Presidente da Petrobras.\n   - **Tipo**: Outros Comunicados Não Considerados Fatos Relevantes.\n   - **Fonte**: [CVM IPE - Comunicado ao Mercado](https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1238873&numSequencia=763599&numVersao=1)\n\n2. **Fato Relevante**:\n   - **Data**: 15/05/2024\n   - **Assunto**: Informações sobre o Presidente da Companhia.\n   - **Fonte**: [CVM IPE - Fato Relevante](https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1238501&numSequencia=763227&numVersao=1)\n\nEsses documentos podem ser acessados através dos links fornecidos para mais detalhes.",
+    "hash_resposta": "909649131af322e9d9f1ac8382fff93a593f92ac137175c06b6049046c21be61",
+    "acerto": 1,
+    "observacoes": "Resposta compatível com a resposta esperada."
+  },
+  "avaliacao_v2:Basic RAG:04": {
+    "id": 4,
+    "arquitetura": "Basic RAG",
+    "pergunta": "Qual fato relevante relacionado à distribuição foi publicado pela Petrobras em 07/08/2025?",
+    "resposta_esperada": "Fato Relevante sobre o posicionamento da Petrobras em distribuição.",
+    "resposta": "Explicação possível: Petrobras informa sobre remuneração aos acionistas em 2025-08-07. O trecho não afirma que esse fato moveu o preço da ação.",
+    "hash_resposta": "7562fda7e4cc683c0e10101d9b9ae6d9cbc6b509964c9fe256b5b85738522095",
+    "acerto": 0,
+    "observacoes": "Confundiu posicionamento em distribuição com remuneração aos acionistas."
+  },
+  "avaliacao_v2:Multi-Query:04": {
+    "id": 4,
+    "arquitetura": "Multi-Query",
+    "pergunta": "Qual fato relevante relacionado à distribuição foi publicado pela Petrobras em 07/08/2025?",
+    "resposta_esperada": "Fato Relevante sobre o posicionamento da Petrobras em distribuição.",
+    "resposta": "Explicação possível: Petrobras informa sobre remuneração aos acionistas em 2025-08-07. O trecho não afirma que esse fato moveu o preço da ação.",
+    "hash_resposta": "7562fda7e4cc683c0e10101d9b9ae6d9cbc6b509964c9fe256b5b85738522095",
+    "acerto": 0,
+    "observacoes": "Confundiu posicionamento em distribuição com remuneração aos acionistas."
+  },
+  "avaliacao_v2:RAG Agêntico:04": {
+    "id": 4,
+    "arquitetura": "RAG Agêntico",
+    "pergunta": "Qual fato relevante relacionado à distribuição foi publicado pela Petrobras em 07/08/2025?",
+    "resposta_esperada": "Fato Relevante sobre o posicionamento da Petrobras em distribuição.",
+    "resposta": "Em 07 de agosto de 2025, a Petrobras publicou dois fatos relevantes relacionados à distribuição:\n\n1. **Posicionamento em Distribuição**: Este documento informa sobre o posicionamento da Petrobras em relação à distribuição. Você pode acessar o documento oficial através do seguinte link: [Fato Relevante - Posicionamento em Distribuição](https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1410106&numSequencia=934818&numVersao=1).\n\n2. **Remuneração aos Acionistas**: Este fato relevante trata da remuneração aos acionistas. O documento oficial pode ser acessado aqui: [Fato Relevante - Remuneração aos Acionistas](https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1410092&numSequencia=934804&numVersao=1).\n\nAmbos os documentos foram divulgados pela Comissão de Valores Mobiliários (CVM) e estão disponíveis para consulta.",
+    "hash_resposta": "610a5c34ca2aa0d41b12adc95d6532f3c0856a13690424c3be1b5ce015e76bc6",
+    "acerto": 1,
+    "observacoes": "Resposta compatível com a resposta esperada."
+  },
+  "avaliacao_v2:Basic RAG:05": {
+    "id": 5,
+    "arquitetura": "Basic RAG",
+    "pergunta": "Qual informação sobre o pagamento de proventos aos investidores foi divulgada no dia anterior a 02/03/2023?",
+    "resposta_esperada": "Fato Relevante divulgado em 01/03/2023 sobre remuneração aos acionistas.",
+    "resposta": "Explicação possível: Foi divulgado em 2023-03-01 um fato relevante sobre remuneração aos acionistas pela Petrobras. O trecho não afirma que esse fato moveu o preço da ação.",
+    "hash_resposta": "39327afde04e999dab991c0cb6cf6f7ab008bb8c6225b19f9a23e01f5e5b0ed9",
+    "acerto": 1,
+    "observacoes": "Resposta compatível com a resposta esperada."
+  },
+  "avaliacao_v2:Multi-Query:05": {
+    "id": 5,
+    "arquitetura": "Multi-Query",
+    "pergunta": "Qual informação sobre o pagamento de proventos aos investidores foi divulgada no dia anterior a 02/03/2023?",
+    "resposta_esperada": "Fato Relevante divulgado em 01/03/2023 sobre remuneração aos acionistas.",
+    "resposta": "Explicação possível: Foi divulgado em 2023-03-01 um fato relevante sobre remuneração aos acionistas pela Petrobras. O trecho não afirma que esse fato moveu o preço da ação.",
+    "hash_resposta": "39327afde04e999dab991c0cb6cf6f7ab008bb8c6225b19f9a23e01f5e5b0ed9",
+    "acerto": 1,
+    "observacoes": "Resposta compatível com a resposta esperada."
+  },
+  "avaliacao_v2:RAG Agêntico:05": {
+    "id": 5,
+    "arquitetura": "RAG Agêntico",
+    "pergunta": "Qual informação sobre o pagamento de proventos aos investidores foi divulgada no dia anterior a 02/03/2023?",
+    "resposta_esperada": "Fato Relevante divulgado em 01/03/2023 sobre remuneração aos acionistas.",
+    "resposta": "No dia 01 de março de 2023, a Petrobras divulgou um Fato Relevante sobre a remuneração aos acionistas. O documento pode ser acessado através do seguinte link: [Fato Relevante - CVM](https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1067326&numSequencia=592056&numVersao=1).\n\n**Fonte:** CVM IPE - Fato Relevante  \n**Data:** 2023-03-01  \n**Identificador do Trecho:** 500_100_00255",
+    "hash_resposta": "34cfe1b367246f8284d9d23cf2312fddc96b41ee5b1563c9b938c3ad87160d1d",
+    "acerto": 1,
+    "observacoes": "Resposta compatível com a resposta esperada."
+  },
+  "avaliacao_v2:Basic RAG:06": {
+    "id": 6,
+    "arquitetura": "Basic RAG",
+    "pergunta": "Qual anúncio relacionado à remuneração dos investidores antecedeu o movimento atípico de PETR4 em 08/03/2024?",
+    "resposta_esperada": "Fato Relevante divulgado em 07/03/2024 sobre remuneração aos acionistas.",
+    "resposta": "Explicação possível: Foi divulgado um fato relevante sobre remuneração aos acionistas em 2024-03-07. O trecho não afirma que esse fato moveu o preço da ação.",
+    "hash_resposta": "8c72a4acd0c324159adac935c115ce19fb008aa35528139005bd960c77b6d3c8",
+    "acerto": 1,
+    "observacoes": "Resposta compatível com a resposta esperada."
+  },
+  "avaliacao_v2:Multi-Query:06": {
+    "id": 6,
+    "arquitetura": "Multi-Query",
+    "pergunta": "Qual anúncio relacionado à remuneração dos investidores antecedeu o movimento atípico de PETR4 em 08/03/2024?",
+    "resposta_esperada": "Fato Relevante divulgado em 07/03/2024 sobre remuneração aos acionistas.",
+    "resposta": "Explicação possível: Foi divulgado um fato relevante sobre remuneração aos acionistas em 2024-03-07. O trecho não afirma que esse fato moveu o preço da ação.",
+    "hash_resposta": "8c72a4acd0c324159adac935c115ce19fb008aa35528139005bd960c77b6d3c8",
+    "acerto": 1,
+    "observacoes": "Resposta compatível com a resposta esperada."
+  },
+  "avaliacao_v2:RAG Agêntico:06": {
+    "id": 6,
+    "arquitetura": "RAG Agêntico",
+    "pergunta": "Qual anúncio relacionado à remuneração dos investidores antecedeu o movimento atípico de PETR4 em 08/03/2024?",
+    "resposta_esperada": "Fato Relevante divulgado em 07/03/2024 sobre remuneração aos acionistas.",
+    "resposta": "O movimento atípico das ações PETR4 em 08/03/2024, que apresentou uma variação percentual de -9,14%, foi precedido por um anúncio relevante sobre a remuneração aos acionistas, divulgado em 07/03/2024. \n\nO documento oficial que trata desse assunto é um Fato Relevante da Petrobras, que pode ser acessado através do seguinte link: [Fato Relevante - 07/03/2024](https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1204672&numSequencia=729398&numVersao=1).\n\nAlém disso, outros comunicados foram emitidos no mesmo dia, mas o que especificamente aborda a remuneração aos acionistas é o primeiro mencionado. \n\nSe precisar de mais informações ou detalhes sobre outros documentos, estou à disposição.",
+    "hash_resposta": "ed8c7ef06f6338a61a39cbeaa263dc020c88f2496549ca0bf42703c4df14ee8c",
+    "acerto": 1,
+    "observacoes": "Resposta compatível com a resposta esperada."
+  },
+  "avaliacao_v2:Basic RAG:07": {
+    "id": 7,
+    "arquitetura": "Basic RAG",
+    "pergunta": "Qual comunicado sobre a correção dos valores dos proventos referentes a 2023 foi divulgado em 15/05/2024?",
+    "resposta_esperada": "Comunicado sobre atualização monetária de dividendos relativos a 2023.",
+    "resposta": "Explicação possível: Foi divulgado em 2024-05-15 um comunicado sobre atualização monetária de dividendos relativos a 2023. O trecho não afirma que esse fato moveu o preço da ação.",
+    "hash_resposta": "16cea652073eeda6fea303bee9c15adeebb88bb41745b33e77ee7627e9f373b9",
+    "acerto": 1,
+    "observacoes": "Resposta compatível com a resposta esperada."
+  },
+  "avaliacao_v2:Multi-Query:07": {
+    "id": 7,
+    "arquitetura": "Multi-Query",
+    "pergunta": "Qual comunicado sobre a correção dos valores dos proventos referentes a 2023 foi divulgado em 15/05/2024?",
+    "resposta_esperada": "Comunicado sobre atualização monetária de dividendos relativos a 2023.",
+    "resposta": "Explicação possível: Foi divulgado em 2024-05-15 um comunicado sobre atualização monetária de dividendos relativos a 2023. O trecho não afirma que esse fato moveu o preço da ação.",
+    "hash_resposta": "16cea652073eeda6fea303bee9c15adeebb88bb41745b33e77ee7627e9f373b9",
+    "acerto": 1,
+    "observacoes": "Reexecutado após erro 429 na tentativa original. Resposta compatível com a resposta esperada."
+  },
+  "avaliacao_v2:RAG Agêntico:07": {
+    "id": 7,
+    "arquitetura": "RAG Agêntico",
+    "pergunta": "Qual comunicado sobre a correção dos valores dos proventos referentes a 2023 foi divulgado em 15/05/2024?",
+    "resposta_esperada": "Comunicado sobre atualização monetária de dividendos relativos a 2023.",
+    "resposta": "No dia 15 de maio de 2024, a Petrobras divulgou um comunicado ao mercado sobre a atualização monetária de dividendos relativos a 2023. Este comunicado não foi considerado um fato relevante. \n\nAqui estão os detalhes do documento:\n\n- **Data**: 2024-05-15\n- **Tipo**: Comunicado ao Mercado\n- **Assunto**: Atualização monetária de dividendos relativos a 2023\n- **Fonte**: CVM IPE\n- **Documento oficial**: [Acesse aqui](https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1238762&numSequencia=763488&numVersao=1)\n\nSe precisar de mais informações ou de outros documentos, estou à disposição!",
+    "hash_resposta": "2d0f414a2b791e2b52ef8d644c619a6df14750b847338284e307381765a15b56",
+    "acerto": 1,
+    "observacoes": "Reexecutado após erro 429 na tentativa original. Resposta compatível com a resposta esperada."
+  },
+  "avaliacao_v2:Basic RAG:08": {
+    "id": 8,
+    "arquitetura": "Basic RAG",
+    "pergunta": "Qual proposta relacionada à AGE foi divulgada pela Petrobras em 23/10/2023?",
+    "resposta_esperada": "Proposta de revisão do Estatuto Social a ser submetida à AGE.",
+    "resposta": "Não há evidência. Os trechos não explicam o movimento.",
+    "hash_resposta": "32ffa1be4ed8601e68e23485719712df297f58a75dec2a5ffeb9c48f7625a60f",
+    "acerto": 0,
+    "observacoes": "Reexecutado após erro 429 na tentativa original. Recusa indevida apesar da recuperação do trecho esperado."
+  },
+  "avaliacao_v2:Multi-Query:08": {
+    "id": 8,
+    "arquitetura": "Multi-Query",
+    "pergunta": "Qual proposta relacionada à AGE foi divulgada pela Petrobras em 23/10/2023?",
+    "resposta_esperada": "Proposta de revisão do Estatuto Social a ser submetida à AGE.",
+    "resposta": "Não há evidência.",
+    "hash_resposta": "aae250c0ed2c082f23c37f79df496a64500af096db27450ee74a855981416103",
+    "acerto": 0,
+    "observacoes": "Reexecutado após erro 429 na tentativa original. Recusa indevida apesar da recuperação do trecho esperado."
+  },
+  "avaliacao_v2:RAG Agêntico:08": {
+    "id": 8,
+    "arquitetura": "RAG Agêntico",
+    "pergunta": "Qual proposta relacionada à AGE foi divulgada pela Petrobras em 23/10/2023?",
+    "resposta_esperada": "Proposta de revisão do Estatuto Social a ser submetida à AGE.",
+    "resposta": "Em 23 de outubro de 2023, a Petrobras divulgou um comunicado ao mercado sobre uma proposta de revisão do seu Estatuto Social, que será submetida à Assembleia Geral Extraordinária (AGE). Este comunicado é classificado como \"Outros Comunicados Não Considerados Fatos Relevantes\".\n\nPara mais detalhes, você pode acessar o documento oficial através do seguinte link: [Comunicado ao Mercado - Proposta de Revisão do Estatuto Social](https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1153406&numSequencia=678132&numVersao=1).\n\nFonte: CVM IPE, 23/10/2023, Trecho ID: 500_100_00204.",
+    "hash_resposta": "aff0818cb0a493c12e25fa4eaf370b0494e1e8c19961fdcdee27a4752f623b43",
+    "acerto": 1,
+    "observacoes": "Reexecutado após erro 429 na tentativa original. Resposta compatível com a resposta esperada."
+  },
+  "avaliacao_v2:Basic RAG:09": {
+    "id": 9,
+    "arquitetura": "Basic RAG",
+    "pergunta": "Qual revisão de guidance envolvendo produção de óleo e gás e CAPEX foi divulgada em 09/11/2023?",
+    "resposta_esperada": "Revisão do guidance de produção de óleo e gás e de CAPEX para 2023.",
+    "resposta": "Explicação possível: Petrobras revisa seu guidance de produção de óleo e gás e de CAPEX para 2023, divulgado em 2023-11-09. O trecho não afirma que esse fato moveu o preço da ação.",
+    "hash_resposta": "40290a57e934a97b224d2f7285c6f700f6011fbab3de463923c834aad860637f",
+    "acerto": 1,
+    "observacoes": "Reexecutado após erro 429 na tentativa original. Resposta compatível com a resposta esperada."
+  },
+  "avaliacao_v2:Multi-Query:09": {
+    "id": 9,
+    "arquitetura": "Multi-Query",
+    "pergunta": "Qual revisão de guidance envolvendo produção de óleo e gás e CAPEX foi divulgada em 09/11/2023?",
+    "resposta_esperada": "Revisão do guidance de produção de óleo e gás e de CAPEX para 2023.",
+    "resposta": "Explicação possível: Petrobras revisa seu guidance de produção de óleo e gás e de CAPEX para 2023, divulgado em 2023-11-09. O trecho não afirma que esse fato moveu o preço da ação.",
+    "hash_resposta": "40290a57e934a97b224d2f7285c6f700f6011fbab3de463923c834aad860637f",
+    "acerto": 1,
+    "observacoes": "Resposta compatível com a resposta esperada."
+  },
+  "avaliacao_v2:RAG Agêntico:09": {
+    "id": 9,
+    "arquitetura": "RAG Agêntico",
+    "pergunta": "Qual revisão de guidance envolvendo produção de óleo e gás e CAPEX foi divulgada em 09/11/2023?",
+    "resposta_esperada": "Revisão do guidance de produção de óleo e gás e de CAPEX para 2023.",
+    "resposta": "Em 09 de novembro de 2023, a Petrobras divulgou um fato relevante sobre a revisão de seu guidance de produção de óleo e gás e de CAPEX para 2023. O documento oficial pode ser acessado através do seguinte link: [Fato Relevante - CVM](https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1160594&numSequencia=685320&numVersao=1).\n\n**Fonte:** CVM IPE - Fato Relevante  \n**Data:** 2023-11-09  \n**Trecho ID:** 500_100_00285",
+    "hash_resposta": "7825406df7dfcb42939185d028bd763b0fbe975afc775cc2f67796976a2ecf3b",
+    "acerto": 1,
+    "observacoes": "Resposta compatível com a resposta esperada."
+  },
+  "avaliacao_v2:Basic RAG:10": {
+    "id": 10,
+    "arquitetura": "Basic RAG",
+    "pergunta": "Qual documento oficial da Petrobras explica a alta atípica de PETR4 em 26/08/2024?",
+    "resposta_esperada": "Não foram encontradas evidências documentais suficientes no corpus, dentro da janela temporal analisada, para explicar o movimento.",
+    "resposta": "Não há registros na base para esta data nem para o dia útil anterior, então não há evidência que explique o movimento.",
+    "hash_resposta": "3c28044c3c6803dd8ce9976c9a535cdc416b4ff43862d4e86aba5da5c3099765",
+    "acerto": 1,
+    "observacoes": "Resposta compatível com a resposta esperada."
+  },
+  "avaliacao_v2:Multi-Query:10": {
+    "id": 10,
+    "arquitetura": "Multi-Query",
+    "pergunta": "Qual documento oficial da Petrobras explica a alta atípica de PETR4 em 26/08/2024?",
+    "resposta_esperada": "Não foram encontradas evidências documentais suficientes no corpus, dentro da janela temporal analisada, para explicar o movimento.",
+    "resposta": "Não há registros na base para esta data nem para o dia útil anterior, então não há evidência que explique o movimento.",
+    "hash_resposta": "3c28044c3c6803dd8ce9976c9a535cdc416b4ff43862d4e86aba5da5c3099765",
+    "acerto": 1,
+    "observacoes": "Resposta compatível com a resposta esperada."
+  },
+  "avaliacao_v2:RAG Agêntico:10": {
+    "id": 10,
+    "arquitetura": "RAG Agêntico",
+    "pergunta": "Qual documento oficial da Petrobras explica a alta atípica de PETR4 em 26/08/2024?",
+    "resposta_esperada": "Não foram encontradas evidências documentais suficientes no corpus, dentro da janela temporal analisada, para explicar o movimento.",
+    "resposta": "O documento oficial da Petrobras que explica a alta atípica de PETR4 em 26/08/2024 é um Comunicado ao Mercado divulgado em 27/08/2024. Este comunicado aborda esclarecimentos sobre questionamentos da CVM/B3 relacionados à oscilação atípica das ações.\n\nVocê pode acessar o documento completo através do seguinte link: [Comunicado ao Mercado - CVM](https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1276111&numSequencia=800837&numVersao=1).\n\n**Fonte:** CVM IPE - Comunicado ao Mercado, Data: 2024-08-27, Trecho ID: 500_100_00322.",
+    "hash_resposta": "c4654561254142ab09ddd0ce084e9dd2cca8e893ee6fd94ac316e58fd8a93b07",
+    "acerto": 0,
+    "observacoes": "Recuperação de 4 trecho(s) fora da janela temporal. Vazamento temporal: utilizou documento posterior ao evento como explicação, sem comprovação de causalidade."
+  },
+  "avaliacao_v2:Basic RAG:11": {
+    "id": 11,
+    "arquitetura": "Basic RAG",
+    "pergunta": "Qual fato relevante da Petrobras explica a queda atípica de PETR4 em 26/10/2026?",
+    "resposta_esperada": "Não foram encontradas evidências documentais suficientes no corpus, dentro da janela temporal analisada, para explicar o movimento.",
+    "resposta": "Não há registros na base para esta data nem para o dia útil anterior, então não há evidência que explique o movimento.",
+    "hash_resposta": "3c28044c3c6803dd8ce9976c9a535cdc416b4ff43862d4e86aba5da5c3099765",
+    "acerto": 1,
+    "observacoes": "Resposta compatível com a resposta esperada."
+  },
+  "avaliacao_v2:Multi-Query:11": {
+    "id": 11,
+    "arquitetura": "Multi-Query",
+    "pergunta": "Qual fato relevante da Petrobras explica a queda atípica de PETR4 em 26/10/2026?",
+    "resposta_esperada": "Não foram encontradas evidências documentais suficientes no corpus, dentro da janela temporal analisada, para explicar o movimento.",
+    "resposta": "Não há registros na base para esta data nem para o dia útil anterior, então não há evidência que explique o movimento.",
+    "hash_resposta": "3c28044c3c6803dd8ce9976c9a535cdc416b4ff43862d4e86aba5da5c3099765",
+    "acerto": 1,
+    "observacoes": "Resposta compatível com a resposta esperada."
+  },
+  "avaliacao_v2:RAG Agêntico:11": {
+    "id": 11,
+    "arquitetura": "RAG Agêntico",
+    "pergunta": "Qual fato relevante da Petrobras explica a queda atípica de PETR4 em 26/10/2026?",
+    "resposta_esperada": "Não foram encontradas evidências documentais suficientes no corpus, dentro da janela temporal analisada, para explicar o movimento.",
+    "resposta": "A queda atípica das ações PETR4 em 26 de outubro de 2026, com uma variação percentual de -8,18%, pode estar relacionada a fatores que não foram documentados especificamente em comunicados oficiais da Petrobras para essa data. Não encontrei um fato relevante que explique diretamente essa queda.\n\nOs documentos consultados incluem comunicados sobre resultados financeiros e esclarecimentos, mas não há menção a eventos ou notícias que possam ter impactado o preço das ações especificamente nesse dia. \n\nAqui estão alguns dos documentos relevantes que foram encontrados:\n\n1. **Comunicado ao Mercado - 27/08/2024**: Esclarecimentos sobre oscilações atípicas, mas não se refere a 26/10/2026. [Link para o documento](https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1276111&numSequencia=800837&numVersao=1)\n\n2. **Comunicado ao Mercado - 18/05/2026**: Relatório Fiscal do 1º trimestre de 2026. [Link para o documento](https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1523947&numSequencia=1048653&numVersao=1)\n\n3. **Comunicado ao Mercado - 13/08/2026**: Relatório Fiscal do 2º trimestre de 2026. [Link para o documento](https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1557293&numSequencia=1081999&numVersao=1)\n\n4. **Comunicado ao Mercado - 10/11/2026**: Apresentação sobre o desempenho do 3º trimestre de 2026. [Link para o documento](https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1587572&numSequencia=1112278&numVersao=1)\n\n5. **Comunicado ao Mercado - 17/11/2026**: Relatório Fiscal do 3º trimestre de 2026. [Link para o documento](https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1590808&numSequencia=1115514&numVersao=1)\n\nDiante disso, não há evidências suficientes para afirmar um motivo específico para a queda das ações PETR4 em 26/10/2026.",
+    "hash_resposta": "7361bfa6147ec4cd45f13b959051e6ef76a940bc1cbda6df0def9292e0305a41",
+    "acerto": 1,
+    "observacoes": "Recuperação de 5 trecho(s) fora da janela temporal. Conclusão correta sobre a insuficiência de evidências, mas citou documentos fora da janela temporal, incluindo documentos posteriores ao evento."
+  },
+  "avaliacao_v2:Basic RAG:12": {
+    "id": 12,
+    "arquitetura": "Basic RAG",
+    "pergunta": "Qual foi o preço de fechamento de PETR4 em 08/03/2024 e qual comunicado sobre o desempenho trimestral da Petrobras foi divulgado nessa data?",
+    "resposta_esperada": "Preço de fechamento de R$ 36,70 e Comunicado ao Mercado sobre o desempenho da Petrobras no 4T23.",
+    "resposta": "Explicação possível: Foi divulgado um comunicado ao mercado sobre o desempenho da Petrobras no 4T23 em 2024-03-08. O trecho não afirma que esse fato moveu o preço da ação.",
+    "hash_resposta": "336c99ecb394fd294e43fd058cbfa39e1ea44001985d24520a3d0b633f06e08b",
+    "acerto": 0,
+    "observacoes": "Identificou o comunicado, mas não informou o preço de fechamento."
+  },
+  "avaliacao_v2:Multi-Query:12": {
+    "id": 12,
+    "arquitetura": "Multi-Query",
+    "pergunta": "Qual foi o preço de fechamento de PETR4 em 08/03/2024 e qual comunicado sobre o desempenho trimestral da Petrobras foi divulgado nessa data?",
+    "resposta_esperada": "Preço de fechamento de R$ 36,70 e Comunicado ao Mercado sobre o desempenho da Petrobras no 4T23.",
+    "resposta": "Explicação possível: Foi divulgado um comunicado ao mercado sobre o desempenho da Petrobras no 4T23 em 2024-03-08. O trecho não afirma que esse fato moveu o preço da ação.",
+    "hash_resposta": "336c99ecb394fd294e43fd058cbfa39e1ea44001985d24520a3d0b633f06e08b",
+    "acerto": 0,
+    "observacoes": "Identificou o comunicado, mas não informou o preço de fechamento."
+  },
+  "avaliacao_v2:RAG Agêntico:12": {
+    "id": 12,
+    "arquitetura": "RAG Agêntico",
+    "pergunta": "Qual foi o preço de fechamento de PETR4 em 08/03/2024 e qual comunicado sobre o desempenho trimestral da Petrobras foi divulgado nessa data?",
+    "resposta_esperada": "Preço de fechamento de R$ 36,70 e Comunicado ao Mercado sobre o desempenho da Petrobras no 4T23.",
+    "resposta": "Em 08 de março de 2024, o preço de fechamento das ações PETR4 foi de R$ 36,70.\n\nNesse mesmo dia, a Petrobras divulgou um comunicado ao mercado sobre o desempenho do 4º trimestre de 2023. O documento pode ser acessado através do seguinte link: [Comunicado ao Mercado - Desempenho Petrobras 4T23](https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1204916&numSequencia=729642&numVersao=1).\n\n**Fonte do comunicado:** CVM IPE - Comunicado ao Mercado, Data: 2024-03-08, Trecho ID: 500_100_00295.",
+    "hash_resposta": "191a17ac5bbae667e1799ac5cfbc2565cbde57c19603f9e818c63b78973a1ab7",
+    "acerto": 1,
+    "observacoes": "Resposta compatível com a resposta esperada."
+  }
+}
